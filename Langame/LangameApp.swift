@@ -11,7 +11,7 @@ import SwiftUI
 struct LangameApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
         }
     }
 }
